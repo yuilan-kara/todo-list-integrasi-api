@@ -1,0 +1,126 @@
+body {
+    background-color: transparent;
+    margin: 0%;
+}
+
+.isi-form {
+    font-family: "Montserrat", sans-serif;
+    background-color: rgb(131, 155, 90);
+    color: rgb(255, 197, 211);
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    height: auto;
+    width: 90%;
+    max-width: 500px;
+    margin: 8% auto;
+    gap: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.isi-form h3 {
+    margin: 0%;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgb(168, 228, 153);
+    color: white;
+    padding: 8px 16px;
+    height: auto;
+    width: fit-content; 
+    border-radius: 8%;
+}
+
+.isi-form p {
+    margin: 0%;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.isi-form input {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #517247;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    height: auto;
+    width: 90%;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+.form-group {
+  display: flex;
+  align-items: center; 
+  max-width: 600px;
+  gap: 20px;
+  height: 10%; 
+}
+
+.input-kolom {
+  flex: 1; 
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+.tombol-submit {
+  padding: 10px 20px;
+  border: 1px solid rgb(168, 228, 153);
+  background-color: rgb(168, 228, 153);
+  color: white;
+  border-radius:6px; 
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.tombol-submit:hover {
+  background-color: #517247;
+}
+
+#daftar {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Desain setiap item tugas menjadi bentuk card */
+#daftar li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.25); /* Warna kartu lebih gelap agar kontras */
+  border: 1px solid rgba(255, 255, 255, 0.15); /* Garis tepi tipis */
+  padding: 12px 15px; /* Ruang di dalam kartu */
+  border-radius: 8px; /* Sudut kartu melengkung */
+  margin-bottom: 10px; /* Jarak antar kartu */
+  cursor: pointer;
+  font-family: 'Times New Roman', Times, serif;
+  color: white;
+}
+
+/* Atau jika hanya ingin memberi jarak sedikit di sebelah kiri tombol */
+#daftar li button {
+  margin-left: 15px;
+  background-color: rgb(168, 228, 153);
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#daftar li button:hover {
+    background-color: #517247;
+}
+
+.selesai { text-decoration: line-through; }
+
+
+
+
+
+
+
